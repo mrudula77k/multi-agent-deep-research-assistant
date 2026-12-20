@@ -1,0 +1,79 @@
+{
+  "question": "Compare the leading real-time conversational video / AI avatar platforms: pricing, latency, API features, funding and main customers.",
+  "started_at_utc": "2026-12-20T15:43:31.117578+00:00",
+  "elapsed_ms": 207295,
+  "steps": [
+    {
+      "agent": "Funding and customers",
+      "tool": "Tavily search/page extraction",
+      "latency_ms": 958,
+      "usage": {
+        "api_credits": 2,
+        "usage_reported_by_provider": false
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016,
+      "query": "Compare the leading real-time conversational video / AI avatar platforms: pricing, latency, API features, funding and main customers. company funding customers deployments"
+    },
+    {
+      "agent": "Latency and capabilities",
+      "tool": "Tavily search/page extraction",
+      "latency_ms": 961,
+      "usage": {
+        "api_credits": 2,
+        "usage_reported_by_provider": false
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016,
+      "query": "Compare the leading real-time conversational video / AI avatar platforms: pricing, latency, API features, funding and main customers. real-time latency product capabilities"
+    },
+    {
+      "agent": "Pricing and API features",
+      "tool": "Tavily search/page extraction",
+      "latency_ms": 1154,
+      "usage": {
+        "api_credits": 2,
+        "usage_reported_by_provider": false
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016,
+      "query": "Compare the leading real-time conversational video / AI avatar platforms: pricing, latency, API features, funding and main customers. pricing API features developer documentation"
+    },
+    {
+      "agent": "synthesis",
+      "tool": "gemini-3.8-flash",
+      "latency_ms": 35647,
+      "usage": {
+        "input_tokens": 2815,
+        "output_tokens": 3713,
+        "total_tokens": 6528
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016035
+    },
+    {
+      "agent": "claim_verification",
+      "tool": "gemini-3.8-flash",
+      "latency_ms": 170192,
+      "usage": {
+        "input_tokens": 5381,
+        "output_tokens": 6294,
+        "total_tokens": 11675
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.02763825
+    }
+  ],
+  "totals": {
+    "tavily_api_credits": 6,
+    "billed_cost_usd": 0.0,
+    "paid_equivalent_usd": 0.09167325
+  },
+  "cost_note": "Free-tier billed cost is shown as $0. Paid-equivalent estimates use the published per-credit/token rates and can change; check provider dashboards for account totals.",
+  "error": null
+}

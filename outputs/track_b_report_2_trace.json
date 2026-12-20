@@ -1,0 +1,79 @@
+{
+  "question": "What does current peer-reviewed research say about how well nervous-system regulation techniques reduce workplace stress?",
+  "started_at_utc": "2026-12-20T06:25:57.567586+00:00",
+  "elapsed_ms": 205825,
+  "steps": [
+    {
+      "agent": "Workplace outcomes",
+      "tool": "Tavily search/page extraction",
+      "latency_ms": 352,
+      "usage": {
+        "api_credits": 2,
+        "usage_reported_by_provider": false
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016,
+      "query": "What does current peer-reviewed research say about how well nervous-system regulation techniques reduce workplace stress? workplace employees randomized controlled trial"
+    },
+    {
+      "agent": "Methods and limitations",
+      "tool": "Tavily search/page extraction",
+      "latency_ms": 353,
+      "usage": {
+        "api_credits": 2,
+        "usage_reported_by_provider": false
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016,
+      "query": "What does current peer-reviewed research say about how well nervous-system regulation techniques reduce workplace stress? intervention study design limitations"
+    },
+    {
+      "agent": "Peer-reviewed evidence",
+      "tool": "Tavily search/page extraction",
+      "latency_ms": 1285,
+      "usage": {
+        "api_credits": 2,
+        "usage_reported_by_provider": false
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.016,
+      "query": "What does current peer-reviewed research say about how well nervous-system regulation techniques reduce workplace stress? peer reviewed systematic review meta analysis"
+    },
+    {
+      "agent": "synthesis",
+      "tool": "gemini-3.8-flash",
+      "latency_ms": 58600,
+      "usage": {
+        "input_tokens": 5222,
+        "output_tokens": 2082,
+        "total_tokens": 7304
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.011724
+    },
+    {
+      "agent": "claim_verification",
+      "tool": "gemini-3.8-flash",
+      "latency_ms": 145803,
+      "usage": {
+        "input_tokens": 7294,
+        "output_tokens": 5877,
+        "total_tokens": 13171
+      },
+      "billing_tier": "free",
+      "billed_cost_usd": 0.0,
+      "paid_equivalent_usd": 0.02750925
+    }
+  ],
+  "cost_note": "Free-tier billed cost is shown as $0. Paid-equivalent estimates use the published per-credit/token rates and can change; check provider dashboards for account totals.",
+  "error": null,
+  "totals": {
+    "tavily_api_credits": 6,
+    "billed_cost_usd": 0.0,
+    "paid_equivalent_usd": 0.08723325
+  }
+}
